@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multistep Project Form</title>
+    <link href="styles3.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="card" id="card">
+    
+    <!-- 1. Progress Bar Container -->
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+        <div class="circle active" id="c1">1</div>
+        <div class="circle" id="c2">2</div>
+        <div class="circle" id="c3">3</div>
+    </div>
+
+    <!-- 2. STEP 1 (Personal Details) -->
+    <div class="form-step active-step" id="step-1">
+        <h2 class="form-title">Personal details</h2>
+        <div class="input-group">
+            <input type="text" id="name" placeholder="enter your name">
+            <input type="email" id="email" placeholder="enter your email">
+            <input type="date" id="date">
+        </div>
+    </div>
+
+    <!-- 3. STEP 2 (Account Info) -->
+    <div class="form-step" id="step-2">
+        <h2 class="form-title">Account Info</h2>
+        <div class="input-group">
+            <input type="text" id="username" placeholder="enter username">
+            <input type="password" id="password" placeholder="enter password">
+            <input type="password" id="confirmPassword" placeholder="confirm password">
+        </div>
+    </div>
+
+    <!-- 4. STEP 3 (Final Verification) -->
+    <div class="form-step" id="step-3">
+        <h2 class="form-title">Verification</h2>
+        <div class="input-group">
+            <input type="text" id="otp" placeholder="enter OTP">
+            <input type="text" id="captcha" placeholder="enter captcha">
+        </div>
+    </div>
+
+    <!-- 5. Navigation Buttons -->
+    <div class="btn-group">
+        <button type="button" id="btnBack" onclick="back()" disabled>Back</button>
+        <button type="button" id="btnNext" onclick="next()">Next</button>
+    </div>
+</div>
+
+<script src="script3.js"></script>
+
+</body>
+</html>
